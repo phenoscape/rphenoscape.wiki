@@ -6,5 +6,5 @@ User-oriented documentation would be in the package README, vignettes, and docum
 
 # User Stories
 
-* [Test](Test)
+* [Test](Home)
 * [Data Science & Statistics](User-Stories:-Data-Science-&-Statistics)
