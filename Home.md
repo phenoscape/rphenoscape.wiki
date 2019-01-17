@@ -6,4 +6,6 @@ User-oriented documentation would be in the package README, vignettes, and docum
 
 # User Stories
 
+* [Downloading data](User-Stories#downloading-data)
+* [OntoTrace](User-Stories#ontotrace)
 * [Data Science & Statistics](User-Stories#data-science--statistics)
