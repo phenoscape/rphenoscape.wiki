@@ -1,7 +1,7 @@
-Table of contents:
-1. Downloading data
-2. OntoTrace
-3. Data Science & Statistics
+## Table of contents:
+1. [OntoTrace](#ontotrace)
+2. [Data Science & Statistics](#data-science--statistics)
+3. [Phylogenetic Comparative Approaches](#phylogenetic-comparative-approaches)
 
 # OntoTrace
 
