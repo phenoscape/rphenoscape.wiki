@@ -1,3 +1,8 @@
+Table of contents:
+1. Downloading data
+2. OntoTrace
+3. Data Science & Statistics
+
 # OntoTrace
 
 ## Customized Presence-Absence Matrix
