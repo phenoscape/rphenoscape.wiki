@@ -43,7 +43,7 @@ Second, Walter needs to determine which entities are lacking annotations for the
 
 ## Character and character state dependency
 
-### Presense/absence-based dependency
+### PresenCe/absence-based dependency
 
 Sasha has a character matrix in R and wants to reconstruct stochastic character maps of these characters on a phylogeny using Sergei's PARAMO pipeline. To do so, Sasha must account for all dependencies between character states in the data matrix. For the example of presence/absence of anatomical entities, Sasha uses Rphenoscape to query with a list of anatomical trait entities, and receives as result a list of (bi)directional dependencies. Here, a dependency between characters A and B is defined as the presence of one implying the presence of the other, or the absence of one implying the absence of the other. This list of dependencies can then be used in Sergei's pipeline to amalgamate (lump) characters into suites of dependent characters so that they may be properly reconstructed using stochastic character mapping. This information allows the user to estimate ancestral states, compare rates across body regions, and analyze whole anatomy evolutionary rates.
 
